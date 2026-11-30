@@ -1,0 +1,82 @@
+
+---
+title: Computer Science
+tags:
+  - computer-science
+  - fundamentals
+  - foundations
+---
+
+# Computer Science 
+
+Computer Science Fundamentals explores the theoretical and practical foundations of computing systems.
+
+This learning area focuses on understanding how computers work, how information is represented, how operating systems manage resources, and how computing systems communicate and interact.
+
+## Learning Objectives
+
+After completing this learning area, you should be able to:
+
+- Understand the fundamental principles of computer systems.
+- Explain how computers represent and process data.
+- Understand computer architecture and memory organization.
+- Understand operating systems and process management.
+- Explain computer networking fundamentals.
+- Understand databases and distributed systems.
+- Develop strong computational thinking skills.
+
+## Learning Areas
+
+### 01. Operating Systems
+
+Understand how operating systems manage hardware, software, processes, memory, and system resources.
+
+### 02. Networking
+
+Understand how computers communicate, exchange information, and connect through networks.
+
+### 03. Memory
+
+Learn how computer memory works, including memory hierarchy, virtual memory, stack, heap, and memory management.
+
+### 04. Computer Architecture
+
+Explore CPU architecture, registers, ALU, instruction cycles, cache, and computer organization.
+
+### 05. Data Representations
+
+Understand how computers represent numbers, text, information, and other types of data in binary.
+
+- [[01. Foundations/Computer Science/05. Data Representations/index|Buka catatan Data Representations]]
+
+### 06. Processes & Threads
+
+Study processes, threads, concurrency, parallelism, synchronization, and scheduling.
+
+### 07. Algorithms & Data Structures
+
+Learn computational problem-solving, algorithmic complexity, data structures, and algorithm design.
+
+### 08. Database Systems
+
+Understand database architecture, relational databases, SQL, transactions, indexing, and data management.
+
+### 09. Distributed Systems
+
+Explore distributed computing, communication, replication, consistency, fault tolerance, and scalability.
+
+## Academic References
+
+- [MIT OpenCourseWare](https://ocw.mit.edu/)
+- [Harvard CS50](https://cs50.harvard.edu/x/)
+- [Stanford Computer Science](https://www.cs.stanford.edu/)
+- [UC Berkeley Computer Science](https://www2.eecs.berkeley.edu/Courses/CS/)
+- [Carnegie Mellon University](https://www.csd.cs.cmu.edu/)
+
+## Learning Principles
+
+1. Understand concepts before memorizing them.
+2. Study the theory behind every technology.
+3. Connect theoretical knowledge with practical implementation.
+4. Use academic references and official documentation.
+5. Build knowledge progressively from fundamentals to advanced concepts.
