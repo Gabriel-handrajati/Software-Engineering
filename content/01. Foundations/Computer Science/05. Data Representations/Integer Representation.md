@@ -20,7 +20,7 @@ Saat membaca field dalam file biner, aturan yang salah bisa mengubah nilai yang 
 
 ## Prasyarat
 
-Bekal yang dipakai adalah pangkat dua dan penjumlahan dasar. Bit adalah digit biner yang bernilai `0` atau `1`. Kalau belum terbiasa membaca nilai biner, mulai dari contoh bobot posisi di subbab 22.
+Bekal yang dipakai adalah pangkat dua, penjumlahan dasar, dan nilai posisi biner. Kalau belum terbiasa membaca pola bit, mulai dari [[01. Foundations/Computer Science/05. Data Representations/Number Systems|Number Systems]]. Subbab 22 merangkum cara membaca bilangan biner.
 
 ## 22. What Is an Integer?
 
