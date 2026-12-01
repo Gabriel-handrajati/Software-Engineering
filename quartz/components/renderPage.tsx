@@ -93,11 +93,13 @@ export function pageResources(
   })
 
   const contentIndexPath = joinSegments(baseDir, "static/contentIndex.json")
+  // The preview rebuilds the index at the same URL; bypass any older browser copy.
+  const contentIndexFetchOptions = ctx?.argv.serve ? ', { cache: "no-store" }' : ""
   // static/contentIndex.json is emitted by the content-index plugin, which may be disabled.
   // Resolve to an empty index instead of rejecting so consumers (search, explorer, graph, …)
   // degrade gracefully rather than throwing uncaught errors on every page.
   const contentIndexScript =
-    `const fetchData = fetch("${contentIndexPath}")` +
+    `const fetchData = fetch("${contentIndexPath}"${contentIndexFetchOptions})` +
     `.then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json() })` +
     `.catch(e => { console.warn("[Quartz] Could not load ${contentIndexPath} (" + e.message + "); is configuration.contentIndex disabled?"); return {} });` +
     // Absolute URL of static/ (plugin assets live in static/plugins/<to>). Resolved once on the
