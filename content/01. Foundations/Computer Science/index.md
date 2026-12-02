@@ -31,6 +31,8 @@ After completing this learning area, you should be able to:
 
 Understand how operating systems manage hardware, software, processes, memory, and system resources.
 
+- [[01. Foundations/Computer Science/01. Operating Systems/index|Buka bab Operating Systems]]
+
 ### 02. Networking
 
 Understand how computers communicate, exchange information, and connect through networks.
