@@ -37,6 +37,8 @@ Understand how operating systems manage hardware, software, processes, memory, a
 
 Understand how computers communicate, exchange information, and connect through networks.
 
+- [[01. Foundations/Computer Science/02. Networking/index|Buka bab Computer Networking]]
+
 ### 03. Memory
 
 Learn how computer memory works, including memory hierarchy, virtual memory, stack, heap, and memory management.
