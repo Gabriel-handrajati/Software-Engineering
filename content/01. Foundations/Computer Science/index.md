@@ -43,9 +43,13 @@ Understand how computers communicate, exchange information, and connect through 
 
 Learn how computer memory works, including memory hierarchy, virtual memory, stack, heap, and memory management.
 
+- [[01. Foundations/Computer Science/03. Memory/index|Buka bab Memory]]
+
 ### 04. Computer Architecture
 
 Explore CPU architecture, registers, ALU, instruction cycles, cache, and computer organization.
+
+- [[01. Foundations/Computer Science/04. Computer Architecture/index|Buka bab Computer Architecture]]
 
 ### 05. Data Representations
 
@@ -57,13 +61,19 @@ Understand how computers represent numbers, text, information, and other types o
 
 Study processes, threads, concurrency, parallelism, synchronization, and scheduling.
 
+- [[01. Foundations/Computer Science/06. Process and Thread/index|Buka bab Processes & Threads]]
+
 ### 07. Algorithms & Data Structures
 
 Learn computational problem-solving, algorithmic complexity, data structures, and algorithm design.
 
+- [[01. Foundations/Computer Science/07. Algorithms & Data Structures/index|Buka bab Algorithms & Data Structures]]
+
 ### 08. Database Systems
 
 Understand database architecture, relational databases, SQL, transactions, indexing, and data management.
+
+- [[01. Foundations/Computer Science/08. Database Systems/index|Buka bab Database Systems]]
 
 ### 09. Distributed Systems
 
