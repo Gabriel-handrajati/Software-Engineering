@@ -79,6 +79,8 @@ Understand database architecture, relational databases, SQL, transactions, index
 
 Explore distributed computing, communication, replication, consistency, fault tolerance, and scalability.
 
+- [[01. Foundations/Computer Science/09. Distributed Systems/index|Buka bab Distributed Systems]]
+
 ## Academic References
 
 - [MIT OpenCourseWare](https://ocw.mit.edu/)
